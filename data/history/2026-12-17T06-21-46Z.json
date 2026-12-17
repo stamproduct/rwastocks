@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-12-17T06-21-46Z",
+  "results": [
+    {
+      "symbol": "TSLAon",
+      "underlying": "TSLA",
+      "stock_price": 363.56,
+      "nav": 363.56,
+      "quotes": [
+        {
+          "last": 371.22,
+          "bid": 370.64,
+          "ask": 371.24,
+          "vol_usdt": 326902.09156,
+          "exchange": "Gate",
+          "symbol": "TSLAON_USDT",
+          "premium_pct": 2.1069,
+          "spread_pct": 0.1618
+        },
+        {
+          "last": 370.58,
+          "bid": 369.22,
+          "ask": 372.1,
+          "vol_usdt": 156643.6,
+          "exchange": "MEXC",
+          "symbol": "TSLAONUSDT",
+          "premium_pct": 1.9309,
+          "spread_pct": 0.777
+        }
+      ]
+    }
+  ]
+}
